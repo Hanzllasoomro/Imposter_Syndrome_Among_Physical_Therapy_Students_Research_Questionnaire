@@ -1,0 +1,15 @@
+Result,Python,SPSS reference,Tolerance,Matches
+Valid B scores,140.0,140.0,0.0,True
+Positive screens,38.0,38.0,0.0,True
+Negative screens,102.0,102.0,0.0,True
+Valid C scores,131.0,131.0,0.0,True
+Mean age,21.39864864864865,21.4,0.0051,True
+Mean GPA,3.4711923076923075,3.47,0.0051,True
+B reliability,0.6525750690840021,0.653,0.00051,True
+Year chi-square,8.162139926845809,8.162,0.00051,True
+Birth order chi-square,2.0367421094883316,2.037,0.00051,True
+C vs D Spearman,0.5027153519060427,0.503,0.00051,True
+C vs F Spearman,0.4696010741949575,0.47,0.00051,True
+C vs G Spearman,0.4539857164232317,0.454,0.00051,True
+Coping selections,433.0,433.0,0.0,True
+Coping valid cases,132.0,132.0,0.0,True

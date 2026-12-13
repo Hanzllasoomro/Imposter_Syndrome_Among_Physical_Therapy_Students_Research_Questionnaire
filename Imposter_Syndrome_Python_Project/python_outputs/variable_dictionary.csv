@@ -1,0 +1,98 @@
+Variable,Question,Measure,Value labels
+ID,Record ID,Nominal,
+A1,Age (in years),Scale,
+A2,Gender,Nominal,1=Male; 2=Female; 3=Prefer not to say
+A3,Current academic year,Ordinal,1=First year; 2=Second year; 3=Third year; 4=Fourth year; 5=Final year
+A4,Programme / department,Nominal,"1=Doctor of Physical Therapy (DPT), Department of Physical Therapy; 2=Other"
+A5,Residence during studies,Nominal,1=Living with family; 2=Hostel / shared accommodation; 3=Alone
+A6,Birth order,Nominal,1=Eldest; 2=Middle; 3=Youngest; 4=Only child
+A7,Are you a first-generation university student in your family?,Nominal,0=No; 1=Yes
+A8,Did you choose physical therapy as your first-choice programme?,Nominal,0=No; 1=Yes
+A9,Have you started clinical placements or hospital rotations?,Nominal,0=No; 1=Yes
+A10,Most recent academic performance (GPA or percentage),Scale,
+A11,How would you rate your own academic performance?,Ordinal,1=Below average; 2=Average; 3=Above average; 4=Excellent
+A12,"Have you ever received any formal academic honours, scholarships or awards?",Nominal,0=No; 1=Yes
+A13,Do you receive any scholarship or financial aid from the university?,Nominal,0=No; 1=Yes
+A14,Have you ever attended a counselling or mental health service?,Nominal,0=No; 1=Yes; 2=Prefer not to say
+B1,Do you secretly worry that others will find out that you're not as bright and capable as they think you are?,Nominal,0=No; 1=Yes
+B2,Do you sometimes shy away from challenges because of a nagging self-doubt?,Nominal,0=No; 1=Yes
+B3,"Do you tend to chalk your accomplishments up to being a ""fluke,"" ""no big deal"" or the fact that people just ""like"" you?",Nominal,0=No; 1=Yes
+B4,"Do you hate making a mistake, being less than fully prepared, or not doing things perfectly?",Nominal,0=No; 1=Yes
+B5,"Do you tend to feel crushed even by constructive criticism, seeing it as evidence of your ""ineptness""?",Nominal,0=No; 1=Yes
+B6,"When you do succeed, do you think ""Phew, I fooled them this time, but I may not be so lucky next time""?",Nominal,0=No; 1=Yes
+B7,"Do you believe that other people (students, colleagues, competitors) are smarter and more capable than you?",Nominal,0=No; 1=Yes
+B8,"Do you live in fear of being found out, discovered, or unmasked?",Nominal,0=No; 1=Yes
+C1,I feel I do not truly belong in my DPT programme.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C2,I doubt my abilities even when my marks or feedback are good.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C3,I feel undeserving of praise or recognition from teachers or peers.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C4,I believe my successes are due to luck or good timing rather than my own ability.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C5,I believe my achievements are only possible because I work excessively hard.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C6,I feel that I have fooled my teachers or classmates into thinking I am more competent than I am.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C7,I worry that others will see me as a failure.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C8,I downplay or deny my accomplishments when someone compliments me.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C9,I feel that my classmates are more intelligent than I am.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C10,I avoid challenging goals or opportunities because I am afraid of not succeeding.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C11,I feel inadequate compared with the people around me.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C12,"I think that if people knew the real me, they would realise I am not as capable as they believe.",Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C13,"After doing well in an exam or assignment, I assume the next one will expose my weaknesses.",Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C14,I find it hard to accept that my success is the result of my own skills.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C15,I hesitate to speak up in class or in practical sessions in case I say something wrong.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C16,I feel anxious when I am asked to present my knowledge or skills in front of others.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C17,I feel like a fraud when others ask me for help or advice.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C18,I compare my achievements with those of other students and feel that mine fall short.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C19,Counting my past successes does not reassure me about my ability.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+C20,I feel that I have to keep proving myself so that no one discovers my shortcomings.,Ordinal,1=Never true; 2=Rarely true; 3=Sometimes true; 4=Often true; 5=Always true
+D1,I set very high standards for myself and feel upset when I do not meet them.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D2,Anything less than a top grade feels like a failure to me.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D3,I find it very hard to submit work unless it is perfect.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D4,I over-prepare for exams and practicals because I fear being unprepared.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D5,I keep thinking about my mistakes long after they have happened.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D6,I fear that one mistake will reveal that I am not good enough.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D7,I find it difficult to feel satisfied with my achievements.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+D8,I would rather not attempt something than risk doing it badly.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E1,I feel confident that I can learn the clinical skills required of a physical therapist.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E2,I trust my own judgment when making decisions about patient care in practice or simulation.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E3,I feel competent when assessing and handling patients under supervision.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E4,I feel comfortable asking supervisors questions without fearing I will look incompetent.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E5,I recognise my own strengths as a future physical therapist.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E6,I believe I will be an effective and compassionate clinician.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E7,I can recover quickly after a mistake in practical or clinical work.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E8,I feel I deserve my place among future healthcare professionals.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E9,I feel prepared for the responsibilities of the clinical environment.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+E10,I can accept constructive feedback from clinical supervisors without doubting my ability.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F1,My family expects me to achieve top results.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F2,"In my family I am (or was) seen as ""the smart one"" who must not fail.",Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F3,I feel my family's pride depends on my academic success.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F4,People around me tend to value a person's worth by their grades or performance.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F5,"I am often compared with siblings, cousins or classmates.",Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F6,I do not receive enough emotional support when I struggle with my studies.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F7,My family does not recognise my achievements as evidence of my real ability.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F8,The competitive environment at my university makes me doubt myself.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F9,I feel pressure to represent my family or community through my profession.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+F10,Social media or peer talk about others' success makes me feel less capable.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+G1,Feeling anxious or tense about my studies,Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G2,"Feeling low, sad or hopeless",Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G3,Feeling emotionally exhausted by my studies (burnout),Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G4,Reduced motivation or productivity,Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G5,Difficulty sleeping because of worry about my performance,Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G6,Loss of self-confidence,Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G7,Dissatisfaction with my choice of programme or career,Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G8,Withdrawing from classmates or avoiding social or academic activities,Ordinal,1=Never; 2=Rarely; 3=Sometimes; 4=Often; 5=Almost always
+G9,Have you ever talked to anyone about feelings of self-doubt or feeling like a fraud?,Nominal,"0=No, I have not talked to anyone; 1=Yes, a friend or classmate; 2=Yes, a family member; 3=Yes, a teacher or mentor; 4=Yes, a counsellor or mental health professional"
+G10,"Does Isra University, Hyderabad Campus offer counselling or student support services?",Nominal,0=No; 1=Yes; 2=I don't know
+G11,Have you used these services?,Nominal,0=No; 1=Yes; 2=Not available
+G13,A peer-support group would help me feel less alone with these feelings.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+G14,A mentorship programme with senior students or faculty would help my confidence.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+G15,Workshops on self-reflection and recognising achievements would be useful for me.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+G16,I would be willing to use counselling services if they were available and confidential.,Ordinal,1=Strongly disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly agree
+G12_1,Remind myself of my past achievements,Nominal,0=No; 1=Yes
+G12_2,Talk to peers who share similar experiences,Nominal,0=No; 1=Yes
+G12_3,Seek advice from a mentor or teacher,Nominal,0=No; 1=Yes
+G12_4,Work even harder or longer,Nominal,0=No; 1=Yes
+G12_5,Avoid the situation or task,Nominal,0=No; 1=Yes
+G12_6,Exercise or physical activity,Nominal,0=No; 1=Yes
+G12_7,"Prayer, meditation or relaxation",Nominal,0=No; 1=Yes
+G12_8,Reflective writing or journaling,Nominal,0=No; 1=Yes
+G12_9,Nothing in particular,Nominal,0=No; 1=Yes
+G12_10,Other,Nominal,0=No; 1=Yes
+G12_conflict,Contradictory coping selection,Nominal,0=No; 1=Yes

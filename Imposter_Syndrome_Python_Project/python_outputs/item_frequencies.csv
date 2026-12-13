@@ -1,0 +1,391 @@
+Code,Response,Frequency,Valid N,Missing N,Valid %,All-record %,Variable,Question
+1.0,Male,14,149,0,9.395973154362416,9.395973154362416,A2,Gender
+2.0,Female,127,149,0,85.23489932885906,85.23489932885906,A2,Gender
+3.0,Prefer not to say,8,149,0,5.369127516778524,5.369127516778524,A2,Gender
+1.0,First year,40,142,7,28.169014084507044,26.845637583892618,A3,Current academic year
+2.0,Second year,27,142,7,19.014084507042252,18.120805369127517,A3,Current academic year
+3.0,Third year,13,142,7,9.154929577464788,8.724832214765101,A3,Current academic year
+4.0,Fourth year,27,142,7,19.014084507042252,18.120805369127517,A3,Current academic year
+5.0,Final year,35,142,7,24.64788732394366,23.48993288590604,A3,Current academic year
+1.0,"Doctor of Physical Therapy (DPT), Department of Physical Therapy",147,147,2,100.0,98.65771812080537,A4,Programme / department
+1.0,Living with family,113,141,8,80.1418439716312,75.83892617449665,A5,Residence during studies
+2.0,Hostel / shared accommodation,27,141,8,19.148936170212767,18.120805369127517,A5,Residence during studies
+3.0,Alone,1,141,8,0.7092198581560284,0.6711409395973155,A5,Residence during studies
+1.0,Eldest,48,145,4,33.10344827586207,32.214765100671144,A6,Birth order
+2.0,Middle,48,145,4,33.10344827586207,32.214765100671144,A6,Birth order
+3.0,Youngest,39,145,4,26.896551724137932,26.174496644295303,A6,Birth order
+4.0,Only child,10,145,4,6.896551724137931,6.7114093959731544,A6,Birth order
+0.0,No,86,146,3,58.9041095890411,57.718120805369125,A7,Are you a first-generation university student in your family?
+1.0,Yes,60,146,3,41.0958904109589,40.26845637583892,A7,Are you a first-generation university student in your family?
+0.0,No,86,145,4,59.310344827586206,57.718120805369125,A8,Did you choose physical therapy as your first-choice programme?
+1.0,Yes,59,145,4,40.689655172413794,39.59731543624161,A8,Did you choose physical therapy as your first-choice programme?
+0.0,No,67,147,2,45.57823129251701,44.966442953020135,A9,Have you started clinical placements or hospital rotations?
+1.0,Yes,80,147,2,54.42176870748299,53.691275167785236,A9,Have you started clinical placements or hospital rotations?
+1.0,Below average,5,148,1,3.3783783783783785,3.3557046979865772,A11,How would you rate your own academic performance?
+2.0,Average,63,148,1,42.567567567567565,42.281879194630875,A11,How would you rate your own academic performance?
+3.0,Above average,39,148,1,26.35135135135135,26.174496644295303,A11,How would you rate your own academic performance?
+4.0,Excellent,41,148,1,27.7027027027027,27.516778523489933,A11,How would you rate your own academic performance?
+0.0,No,101,145,4,69.65517241379311,67.78523489932886,A12,"Have you ever received any formal academic honours, scholarships or awards?"
+1.0,Yes,44,145,4,30.344827586206897,29.530201342281877,A12,"Have you ever received any formal academic honours, scholarships or awards?"
+0.0,No,125,149,0,83.89261744966443,83.89261744966443,A13,Do you receive any scholarship or financial aid from the university?
+1.0,Yes,24,149,0,16.107382550335572,16.107382550335572,A13,Do you receive any scholarship or financial aid from the university?
+0.0,No,95,149,0,63.758389261744966,63.758389261744966,A14,Have you ever attended a counselling or mental health service?
+1.0,Yes,41,149,0,27.516778523489933,27.516778523489933,A14,Have you ever attended a counselling or mental health service?
+2.0,Prefer not to say,13,149,0,8.724832214765101,8.724832214765101,A14,Have you ever attended a counselling or mental health service?
+0.0,No,85,147,2,57.82312925170068,57.04697986577181,B1,Do you secretly worry that others will find out that you're not as bright and capable as they think you are?
+1.0,Yes,62,147,2,42.17687074829932,41.61073825503356,B1,Do you secretly worry that others will find out that you're not as bright and capable as they think you are?
+0.0,No,84,147,2,57.142857142857146,56.375838926174495,B2,Do you sometimes shy away from challenges because of a nagging self-doubt?
+1.0,Yes,63,147,2,42.857142857142854,42.281879194630875,B2,Do you sometimes shy away from challenges because of a nagging self-doubt?
+0.0,No,87,145,4,60.0,58.38926174496644,B3,"Do you tend to chalk your accomplishments up to being a ""fluke,"" ""no big deal"" or the fact that people just ""like"" you?"
+1.0,Yes,58,145,4,40.0,38.92617449664429,B3,"Do you tend to chalk your accomplishments up to being a ""fluke,"" ""no big deal"" or the fact that people just ""like"" you?"
+0.0,No,65,145,4,44.827586206896555,43.624161073825505,B4,"Do you hate making a mistake, being less than fully prepared, or not doing things perfectly?"
+1.0,Yes,80,145,4,55.172413793103445,53.691275167785236,B4,"Do you hate making a mistake, being less than fully prepared, or not doing things perfectly?"
+0.0,No,96,144,5,66.66666666666667,64.42953020134229,B5,"Do you tend to feel crushed even by constructive criticism, seeing it as evidence of your ""ineptness""?"
+1.0,Yes,48,144,5,33.333333333333336,32.214765100671144,B5,"Do you tend to feel crushed even by constructive criticism, seeing it as evidence of your ""ineptness""?"
+0.0,No,97,146,3,66.43835616438356,65.1006711409396,B6,"When you do succeed, do you think ""Phew, I fooled them this time, but I may not be so lucky next time""?"
+1.0,Yes,49,146,3,33.56164383561644,32.88590604026846,B6,"When you do succeed, do you think ""Phew, I fooled them this time, but I may not be so lucky next time""?"
+0.0,No,71,145,4,48.96551724137931,47.651006711409394,B7,"Do you believe that other people (students, colleagues, competitors) are smarter and more capable than you?"
+1.0,Yes,74,145,4,51.03448275862069,49.66442953020134,B7,"Do you believe that other people (students, colleagues, competitors) are smarter and more capable than you?"
+0.0,No,99,146,3,67.8082191780822,66.44295302013423,B8,"Do you live in fear of being found out, discovered, or unmasked?"
+1.0,Yes,47,146,3,32.19178082191781,31.543624161073826,B8,"Do you live in fear of being found out, discovered, or unmasked?"
+1.0,Never true,60,148,1,40.54054054054054,40.26845637583892,C1,I feel I do not truly belong in my DPT programme.
+2.0,Rarely true,30,148,1,20.27027027027027,20.13422818791946,C1,I feel I do not truly belong in my DPT programme.
+3.0,Sometimes true,31,148,1,20.945945945945947,20.80536912751678,C1,I feel I do not truly belong in my DPT programme.
+4.0,Often true,15,148,1,10.135135135135135,10.06711409395973,C1,I feel I do not truly belong in my DPT programme.
+5.0,Always true,12,148,1,8.108108108108109,8.053691275167786,C1,I feel I do not truly belong in my DPT programme.
+1.0,Never true,52,146,3,35.61643835616438,34.899328859060404,C2,I doubt my abilities even when my marks or feedback are good.
+2.0,Rarely true,23,146,3,15.753424657534246,15.436241610738255,C2,I doubt my abilities even when my marks or feedback are good.
+3.0,Sometimes true,46,146,3,31.506849315068493,30.87248322147651,C2,I doubt my abilities even when my marks or feedback are good.
+4.0,Often true,16,146,3,10.95890410958904,10.738255033557047,C2,I doubt my abilities even when my marks or feedback are good.
+5.0,Always true,9,146,3,6.164383561643835,6.040268456375839,C2,I doubt my abilities even when my marks or feedback are good.
+1.0,Never true,53,146,3,36.3013698630137,35.57046979865772,C3,I feel undeserving of praise or recognition from teachers or peers.
+2.0,Rarely true,26,146,3,17.80821917808219,17.449664429530202,C3,I feel undeserving of praise or recognition from teachers or peers.
+3.0,Sometimes true,42,146,3,28.767123287671232,28.187919463087248,C3,I feel undeserving of praise or recognition from teachers or peers.
+4.0,Often true,19,146,3,13.013698630136986,12.751677852348994,C3,I feel undeserving of praise or recognition from teachers or peers.
+5.0,Always true,6,146,3,4.109589041095891,4.026845637583893,C3,I feel undeserving of praise or recognition from teachers or peers.
+1.0,Never true,61,148,1,41.21621621621622,40.939597315436245,C4,I believe my successes are due to luck or good timing rather than my own ability.
+2.0,Rarely true,17,148,1,11.486486486486486,11.409395973154362,C4,I believe my successes are due to luck or good timing rather than my own ability.
+3.0,Sometimes true,31,148,1,20.945945945945947,20.80536912751678,C4,I believe my successes are due to luck or good timing rather than my own ability.
+4.0,Often true,24,148,1,16.216216216216218,16.107382550335572,C4,I believe my successes are due to luck or good timing rather than my own ability.
+5.0,Always true,15,148,1,10.135135135135135,10.06711409395973,C4,I believe my successes are due to luck or good timing rather than my own ability.
+1.0,Never true,23,148,1,15.54054054054054,15.436241610738255,C5,I believe my achievements are only possible because I work excessively hard.
+2.0,Rarely true,29,148,1,19.594594594594593,19.463087248322147,C5,I believe my achievements are only possible because I work excessively hard.
+3.0,Sometimes true,46,148,1,31.08108108108108,30.87248322147651,C5,I believe my achievements are only possible because I work excessively hard.
+4.0,Often true,20,148,1,13.513513513513514,13.422818791946309,C5,I believe my achievements are only possible because I work excessively hard.
+5.0,Always true,30,148,1,20.27027027027027,20.13422818791946,C5,I believe my achievements are only possible because I work excessively hard.
+1.0,Never true,72,147,2,48.97959183673469,48.32214765100671,C6,I feel that I have fooled my teachers or classmates into thinking I am more competent than I am.
+2.0,Rarely true,16,147,2,10.884353741496598,10.738255033557047,C6,I feel that I have fooled my teachers or classmates into thinking I am more competent than I am.
+3.0,Sometimes true,28,147,2,19.047619047619047,18.79194630872483,C6,I feel that I have fooled my teachers or classmates into thinking I am more competent than I am.
+4.0,Often true,22,147,2,14.965986394557824,14.765100671140939,C6,I feel that I have fooled my teachers or classmates into thinking I am more competent than I am.
+5.0,Always true,9,147,2,6.122448979591836,6.040268456375839,C6,I feel that I have fooled my teachers or classmates into thinking I am more competent than I am.
+1.0,Never true,54,145,4,37.241379310344826,36.241610738255034,C7,I worry that others will see me as a failure.
+2.0,Rarely true,26,145,4,17.93103448275862,17.449664429530202,C7,I worry that others will see me as a failure.
+3.0,Sometimes true,33,145,4,22.75862068965517,22.14765100671141,C7,I worry that others will see me as a failure.
+4.0,Often true,21,145,4,14.482758620689655,14.093959731543624,C7,I worry that others will see me as a failure.
+5.0,Always true,11,145,4,7.586206896551724,7.382550335570469,C7,I worry that others will see me as a failure.
+1.0,Never true,48,144,5,33.333333333333336,32.214765100671144,C8,I downplay or deny my accomplishments when someone compliments me.
+2.0,Rarely true,23,144,5,15.972222222222221,15.436241610738255,C8,I downplay or deny my accomplishments when someone compliments me.
+3.0,Sometimes true,40,144,5,27.77777777777778,26.845637583892618,C8,I downplay or deny my accomplishments when someone compliments me.
+4.0,Often true,17,144,5,11.805555555555555,11.409395973154362,C8,I downplay or deny my accomplishments when someone compliments me.
+5.0,Always true,16,144,5,11.11111111111111,10.738255033557047,C8,I downplay or deny my accomplishments when someone compliments me.
+1.0,Never true,46,147,2,31.292517006802722,30.87248322147651,C9,I feel that my classmates are more intelligent than I am.
+2.0,Rarely true,26,147,2,17.687074829931973,17.449664429530202,C9,I feel that my classmates are more intelligent than I am.
+3.0,Sometimes true,39,147,2,26.53061224489796,26.174496644295303,C9,I feel that my classmates are more intelligent than I am.
+4.0,Often true,23,147,2,15.646258503401361,15.436241610738255,C9,I feel that my classmates are more intelligent than I am.
+5.0,Always true,13,147,2,8.843537414965986,8.724832214765101,C9,I feel that my classmates are more intelligent than I am.
+1.0,Never true,54,146,3,36.986301369863014,36.241610738255034,C10,I avoid challenging goals or opportunities because I am afraid of not succeeding.
+2.0,Rarely true,26,146,3,17.80821917808219,17.449664429530202,C10,I avoid challenging goals or opportunities because I am afraid of not succeeding.
+3.0,Sometimes true,30,146,3,20.54794520547945,20.13422818791946,C10,I avoid challenging goals or opportunities because I am afraid of not succeeding.
+4.0,Often true,24,146,3,16.438356164383563,16.107382550335572,C10,I avoid challenging goals or opportunities because I am afraid of not succeeding.
+5.0,Always true,12,146,3,8.219178082191782,8.053691275167786,C10,I avoid challenging goals or opportunities because I am afraid of not succeeding.
+1.0,Never true,59,148,1,39.86486486486486,39.59731543624161,C11,I feel inadequate compared with the people around me.
+2.0,Rarely true,23,148,1,15.54054054054054,15.436241610738255,C11,I feel inadequate compared with the people around me.
+3.0,Sometimes true,31,148,1,20.945945945945947,20.80536912751678,C11,I feel inadequate compared with the people around me.
+4.0,Often true,23,148,1,15.54054054054054,15.436241610738255,C11,I feel inadequate compared with the people around me.
+5.0,Always true,12,148,1,8.108108108108109,8.053691275167786,C11,I feel inadequate compared with the people around me.
+1.0,Never true,66,148,1,44.5945945945946,44.29530201342282,C12,"I think that if people knew the real me, they would realise I am not as capable as they believe."
+2.0,Rarely true,32,148,1,21.62162162162162,21.476510067114095,C12,"I think that if people knew the real me, they would realise I am not as capable as they believe."
+3.0,Sometimes true,27,148,1,18.243243243243242,18.120805369127517,C12,"I think that if people knew the real me, they would realise I am not as capable as they believe."
+4.0,Often true,19,148,1,12.837837837837839,12.751677852348994,C12,"I think that if people knew the real me, they would realise I am not as capable as they believe."
+5.0,Always true,4,148,1,2.7027027027027026,2.684563758389262,C12,"I think that if people knew the real me, they would realise I am not as capable as they believe."
+1.0,Never true,66,147,2,44.89795918367347,44.29530201342282,C13,"After doing well in an exam or assignment, I assume the next one will expose my weaknesses."
+2.0,Rarely true,21,147,2,14.285714285714286,14.093959731543624,C13,"After doing well in an exam or assignment, I assume the next one will expose my weaknesses."
+3.0,Sometimes true,33,147,2,22.448979591836736,22.14765100671141,C13,"After doing well in an exam or assignment, I assume the next one will expose my weaknesses."
+4.0,Often true,17,147,2,11.564625850340136,11.409395973154362,C13,"After doing well in an exam or assignment, I assume the next one will expose my weaknesses."
+5.0,Always true,10,147,2,6.802721088435374,6.7114093959731544,C13,"After doing well in an exam or assignment, I assume the next one will expose my weaknesses."
+1.0,Never true,54,148,1,36.486486486486484,36.241610738255034,C14,I find it hard to accept that my success is the result of my own skills.
+2.0,Rarely true,24,148,1,16.216216216216218,16.107382550335572,C14,I find it hard to accept that my success is the result of my own skills.
+3.0,Sometimes true,37,148,1,25.0,24.83221476510067,C14,I find it hard to accept that my success is the result of my own skills.
+4.0,Often true,20,148,1,13.513513513513514,13.422818791946309,C14,I find it hard to accept that my success is the result of my own skills.
+5.0,Always true,13,148,1,8.783783783783784,8.724832214765101,C14,I find it hard to accept that my success is the result of my own skills.
+1.0,Never true,38,147,2,25.85034013605442,25.503355704697988,C15,I hesitate to speak up in class or in practical sessions in case I say something wrong.
+2.0,Rarely true,17,147,2,11.564625850340136,11.409395973154362,C15,I hesitate to speak up in class or in practical sessions in case I say something wrong.
+3.0,Sometimes true,45,147,2,30.612244897959183,30.201342281879196,C15,I hesitate to speak up in class or in practical sessions in case I say something wrong.
+4.0,Often true,26,147,2,17.687074829931973,17.449664429530202,C15,I hesitate to speak up in class or in practical sessions in case I say something wrong.
+5.0,Always true,21,147,2,14.285714285714286,14.093959731543624,C15,I hesitate to speak up in class or in practical sessions in case I say something wrong.
+1.0,Never true,45,147,2,30.612244897959183,30.201342281879196,C16,I feel anxious when I am asked to present my knowledge or skills in front of others.
+2.0,Rarely true,26,147,2,17.687074829931973,17.449664429530202,C16,I feel anxious when I am asked to present my knowledge or skills in front of others.
+3.0,Sometimes true,37,147,2,25.170068027210885,24.83221476510067,C16,I feel anxious when I am asked to present my knowledge or skills in front of others.
+4.0,Often true,22,147,2,14.965986394557824,14.765100671140939,C16,I feel anxious when I am asked to present my knowledge or skills in front of others.
+5.0,Always true,17,147,2,11.564625850340136,11.409395973154362,C16,I feel anxious when I am asked to present my knowledge or skills in front of others.
+1.0,Never true,63,147,2,42.857142857142854,42.281879194630875,C17,I feel like a fraud when others ask me for help or advice.
+2.0,Rarely true,18,147,2,12.244897959183673,12.080536912751677,C17,I feel like a fraud when others ask me for help or advice.
+3.0,Sometimes true,34,147,2,23.12925170068027,22.818791946308725,C17,I feel like a fraud when others ask me for help or advice.
+4.0,Often true,18,147,2,12.244897959183673,12.080536912751677,C17,I feel like a fraud when others ask me for help or advice.
+5.0,Always true,14,147,2,9.523809523809524,9.395973154362416,C17,I feel like a fraud when others ask me for help or advice.
+1.0,Never true,68,148,1,45.945945945945944,45.63758389261745,C18,I compare my achievements with those of other students and feel that mine fall short.
+2.0,Rarely true,23,148,1,15.54054054054054,15.436241610738255,C18,I compare my achievements with those of other students and feel that mine fall short.
+3.0,Sometimes true,34,148,1,22.972972972972972,22.818791946308725,C18,I compare my achievements with those of other students and feel that mine fall short.
+4.0,Often true,13,148,1,8.783783783783784,8.724832214765101,C18,I compare my achievements with those of other students and feel that mine fall short.
+5.0,Always true,10,148,1,6.756756756756757,6.7114093959731544,C18,I compare my achievements with those of other students and feel that mine fall short.
+1.0,Never true,52,148,1,35.13513513513514,34.899328859060404,C19,Counting my past successes does not reassure me about my ability.
+2.0,Rarely true,37,148,1,25.0,24.83221476510067,C19,Counting my past successes does not reassure me about my ability.
+3.0,Sometimes true,35,148,1,23.64864864864865,23.48993288590604,C19,Counting my past successes does not reassure me about my ability.
+4.0,Often true,13,148,1,8.783783783783784,8.724832214765101,C19,Counting my past successes does not reassure me about my ability.
+5.0,Always true,11,148,1,7.4324324324324325,7.382550335570469,C19,Counting my past successes does not reassure me about my ability.
+1.0,Never true,55,148,1,37.16216216216216,36.91275167785235,C20,I feel that I have to keep proving myself so that no one discovers my shortcomings.
+2.0,Rarely true,20,148,1,13.513513513513514,13.422818791946309,C20,I feel that I have to keep proving myself so that no one discovers my shortcomings.
+3.0,Sometimes true,38,148,1,25.675675675675677,25.503355704697988,C20,I feel that I have to keep proving myself so that no one discovers my shortcomings.
+4.0,Often true,26,148,1,17.56756756756757,17.449664429530202,C20,I feel that I have to keep proving myself so that no one discovers my shortcomings.
+5.0,Always true,9,148,1,6.081081081081081,6.040268456375839,C20,I feel that I have to keep proving myself so that no one discovers my shortcomings.
+1.0,Strongly disagree,58,149,0,38.92617449664429,38.92617449664429,D1,I set very high standards for myself and feel upset when I do not meet them.
+2.0,Disagree,22,149,0,14.765100671140939,14.765100671140939,D1,I set very high standards for myself and feel upset when I do not meet them.
+3.0,Neutral,38,149,0,25.503355704697988,25.503355704697988,D1,I set very high standards for myself and feel upset when I do not meet them.
+4.0,Agree,25,149,0,16.778523489932887,16.778523489932887,D1,I set very high standards for myself and feel upset when I do not meet them.
+5.0,Strongly agree,6,149,0,4.026845637583893,4.026845637583893,D1,I set very high standards for myself and feel upset when I do not meet them.
+1.0,Strongly disagree,33,149,0,22.14765100671141,22.14765100671141,D2,Anything less than a top grade feels like a failure to me.
+2.0,Disagree,40,149,0,26.845637583892618,26.845637583892618,D2,Anything less than a top grade feels like a failure to me.
+3.0,Neutral,46,149,0,30.87248322147651,30.87248322147651,D2,Anything less than a top grade feels like a failure to me.
+4.0,Agree,23,149,0,15.436241610738255,15.436241610738255,D2,Anything less than a top grade feels like a failure to me.
+5.0,Strongly agree,7,149,0,4.697986577181208,4.697986577181208,D2,Anything less than a top grade feels like a failure to me.
+1.0,Strongly disagree,35,145,4,24.137931034482758,23.48993288590604,D3,I find it very hard to submit work unless it is perfect.
+2.0,Disagree,28,145,4,19.310344827586206,18.79194630872483,D3,I find it very hard to submit work unless it is perfect.
+3.0,Neutral,50,145,4,34.48275862068966,33.557046979865774,D3,I find it very hard to submit work unless it is perfect.
+4.0,Agree,21,145,4,14.482758620689655,14.093959731543624,D3,I find it very hard to submit work unless it is perfect.
+5.0,Strongly agree,11,145,4,7.586206896551724,7.382550335570469,D3,I find it very hard to submit work unless it is perfect.
+1.0,Strongly disagree,26,147,2,17.687074829931973,17.449664429530202,D4,I over-prepare for exams and practicals because I fear being unprepared.
+2.0,Disagree,35,147,2,23.80952380952381,23.48993288590604,D4,I over-prepare for exams and practicals because I fear being unprepared.
+3.0,Neutral,41,147,2,27.891156462585034,27.516778523489933,D4,I over-prepare for exams and practicals because I fear being unprepared.
+4.0,Agree,32,147,2,21.768707482993197,21.476510067114095,D4,I over-prepare for exams and practicals because I fear being unprepared.
+5.0,Strongly agree,13,147,2,8.843537414965986,8.724832214765101,D4,I over-prepare for exams and practicals because I fear being unprepared.
+1.0,Strongly disagree,32,147,2,21.768707482993197,21.476510067114095,D5,I keep thinking about my mistakes long after they have happened.
+2.0,Disagree,30,147,2,20.408163265306122,20.13422818791946,D5,I keep thinking about my mistakes long after they have happened.
+3.0,Neutral,37,147,2,25.170068027210885,24.83221476510067,D5,I keep thinking about my mistakes long after they have happened.
+4.0,Agree,30,147,2,20.408163265306122,20.13422818791946,D5,I keep thinking about my mistakes long after they have happened.
+5.0,Strongly agree,18,147,2,12.244897959183673,12.080536912751677,D5,I keep thinking about my mistakes long after they have happened.
+1.0,Strongly disagree,37,149,0,24.83221476510067,24.83221476510067,D6,I fear that one mistake will reveal that I am not good enough.
+2.0,Disagree,31,149,0,20.80536912751678,20.80536912751678,D6,I fear that one mistake will reveal that I am not good enough.
+3.0,Neutral,47,149,0,31.543624161073826,31.543624161073826,D6,I fear that one mistake will reveal that I am not good enough.
+4.0,Agree,19,149,0,12.751677852348994,12.751677852348994,D6,I fear that one mistake will reveal that I am not good enough.
+5.0,Strongly agree,15,149,0,10.06711409395973,10.06711409395973,D6,I fear that one mistake will reveal that I am not good enough.
+1.0,Strongly disagree,40,149,0,26.845637583892618,26.845637583892618,D7,I find it difficult to feel satisfied with my achievements.
+2.0,Disagree,29,149,0,19.463087248322147,19.463087248322147,D7,I find it difficult to feel satisfied with my achievements.
+3.0,Neutral,42,149,0,28.187919463087248,28.187919463087248,D7,I find it difficult to feel satisfied with my achievements.
+4.0,Agree,25,149,0,16.778523489932887,16.778523489932887,D7,I find it difficult to feel satisfied with my achievements.
+5.0,Strongly agree,13,149,0,8.724832214765101,8.724832214765101,D7,I find it difficult to feel satisfied with my achievements.
+1.0,Strongly disagree,36,149,0,24.161073825503355,24.161073825503355,D8,I would rather not attempt something than risk doing it badly.
+2.0,Disagree,40,149,0,26.845637583892618,26.845637583892618,D8,I would rather not attempt something than risk doing it badly.
+3.0,Neutral,38,149,0,25.503355704697988,25.503355704697988,D8,I would rather not attempt something than risk doing it badly.
+4.0,Agree,22,149,0,14.765100671140939,14.765100671140939,D8,I would rather not attempt something than risk doing it badly.
+5.0,Strongly agree,13,149,0,8.724832214765101,8.724832214765101,D8,I would rather not attempt something than risk doing it badly.
+1.0,Strongly disagree,37,148,1,25.0,24.83221476510067,E1,I feel confident that I can learn the clinical skills required of a physical therapist.
+2.0,Disagree,20,148,1,13.513513513513514,13.422818791946309,E1,I feel confident that I can learn the clinical skills required of a physical therapist.
+3.0,Neutral,22,148,1,14.864864864864865,14.765100671140939,E1,I feel confident that I can learn the clinical skills required of a physical therapist.
+4.0,Agree,33,148,1,22.2972972972973,22.14765100671141,E1,I feel confident that I can learn the clinical skills required of a physical therapist.
+5.0,Strongly agree,36,148,1,24.324324324324323,24.161073825503355,E1,I feel confident that I can learn the clinical skills required of a physical therapist.
+1.0,Strongly disagree,14,147,2,9.523809523809524,9.395973154362416,E2,I trust my own judgment when making decisions about patient care in practice or simulation.
+2.0,Disagree,21,147,2,14.285714285714286,14.093959731543624,E2,I trust my own judgment when making decisions about patient care in practice or simulation.
+3.0,Neutral,60,147,2,40.816326530612244,40.26845637583892,E2,I trust my own judgment when making decisions about patient care in practice or simulation.
+4.0,Agree,35,147,2,23.80952380952381,23.48993288590604,E2,I trust my own judgment when making decisions about patient care in practice or simulation.
+5.0,Strongly agree,17,147,2,11.564625850340136,11.409395973154362,E2,I trust my own judgment when making decisions about patient care in practice or simulation.
+1.0,Strongly disagree,20,147,2,13.605442176870747,13.422818791946309,E3,I feel competent when assessing and handling patients under supervision.
+2.0,Disagree,27,147,2,18.367346938775512,18.120805369127517,E3,I feel competent when assessing and handling patients under supervision.
+3.0,Neutral,48,147,2,32.6530612244898,32.214765100671144,E3,I feel competent when assessing and handling patients under supervision.
+4.0,Agree,32,147,2,21.768707482993197,21.476510067114095,E3,I feel competent when assessing and handling patients under supervision.
+5.0,Strongly agree,20,147,2,13.605442176870747,13.422818791946309,E3,I feel competent when assessing and handling patients under supervision.
+1.0,Strongly disagree,17,148,1,11.486486486486486,11.409395973154362,E4,I feel comfortable asking supervisors questions without fearing I will look incompetent.
+2.0,Disagree,16,148,1,10.81081081081081,10.738255033557047,E4,I feel comfortable asking supervisors questions without fearing I will look incompetent.
+3.0,Neutral,40,148,1,27.027027027027028,26.845637583892618,E4,I feel comfortable asking supervisors questions without fearing I will look incompetent.
+4.0,Agree,44,148,1,29.72972972972973,29.530201342281877,E4,I feel comfortable asking supervisors questions without fearing I will look incompetent.
+5.0,Strongly agree,31,148,1,20.945945945945947,20.80536912751678,E4,I feel comfortable asking supervisors questions without fearing I will look incompetent.
+1.0,Strongly disagree,41,147,2,27.891156462585034,27.516778523489933,E5,I recognise my own strengths as a future physical therapist.
+2.0,Disagree,22,147,2,14.965986394557824,14.765100671140939,E5,I recognise my own strengths as a future physical therapist.
+3.0,Neutral,32,147,2,21.768707482993197,21.476510067114095,E5,I recognise my own strengths as a future physical therapist.
+4.0,Agree,37,147,2,25.170068027210885,24.83221476510067,E5,I recognise my own strengths as a future physical therapist.
+5.0,Strongly agree,15,147,2,10.204081632653061,10.06711409395973,E5,I recognise my own strengths as a future physical therapist.
+1.0,Strongly disagree,21,147,2,14.285714285714286,14.093959731543624,E6,I believe I will be an effective and compassionate clinician.
+2.0,Disagree,25,147,2,17.006802721088434,16.778523489932887,E6,I believe I will be an effective and compassionate clinician.
+3.0,Neutral,31,147,2,21.08843537414966,20.80536912751678,E6,I believe I will be an effective and compassionate clinician.
+4.0,Agree,50,147,2,34.01360544217687,33.557046979865774,E6,I believe I will be an effective and compassionate clinician.
+5.0,Strongly agree,20,147,2,13.605442176870747,13.422818791946309,E6,I believe I will be an effective and compassionate clinician.
+1.0,Strongly disagree,11,146,3,7.534246575342466,7.382550335570469,E7,I can recover quickly after a mistake in practical or clinical work.
+2.0,Disagree,32,146,3,21.91780821917808,21.476510067114095,E7,I can recover quickly after a mistake in practical or clinical work.
+3.0,Neutral,32,146,3,21.91780821917808,21.476510067114095,E7,I can recover quickly after a mistake in practical or clinical work.
+4.0,Agree,53,146,3,36.3013698630137,35.57046979865772,E7,I can recover quickly after a mistake in practical or clinical work.
+5.0,Strongly agree,18,146,3,12.32876712328767,12.080536912751677,E7,I can recover quickly after a mistake in practical or clinical work.
+1.0,Strongly disagree,20,147,2,13.605442176870747,13.422818791946309,E8,I feel I deserve my place among future healthcare professionals.
+2.0,Disagree,15,147,2,10.204081632653061,10.06711409395973,E8,I feel I deserve my place among future healthcare professionals.
+3.0,Neutral,42,147,2,28.571428571428573,28.187919463087248,E8,I feel I deserve my place among future healthcare professionals.
+4.0,Agree,51,147,2,34.69387755102041,34.22818791946309,E8,I feel I deserve my place among future healthcare professionals.
+5.0,Strongly agree,19,147,2,12.92517006802721,12.751677852348994,E8,I feel I deserve my place among future healthcare professionals.
+1.0,Strongly disagree,21,148,1,14.18918918918919,14.093959731543624,E9,I feel prepared for the responsibilities of the clinical environment.
+2.0,Disagree,20,148,1,13.513513513513514,13.422818791946309,E9,I feel prepared for the responsibilities of the clinical environment.
+3.0,Neutral,32,148,1,21.62162162162162,21.476510067114095,E9,I feel prepared for the responsibilities of the clinical environment.
+4.0,Agree,47,148,1,31.756756756756758,31.543624161073826,E9,I feel prepared for the responsibilities of the clinical environment.
+5.0,Strongly agree,28,148,1,18.91891891891892,18.79194630872483,E9,I feel prepared for the responsibilities of the clinical environment.
+1.0,Strongly disagree,19,148,1,12.837837837837839,12.751677852348994,E10,I can accept constructive feedback from clinical supervisors without doubting my ability.
+2.0,Disagree,16,148,1,10.81081081081081,10.738255033557047,E10,I can accept constructive feedback from clinical supervisors without doubting my ability.
+3.0,Neutral,41,148,1,27.7027027027027,27.516778523489933,E10,I can accept constructive feedback from clinical supervisors without doubting my ability.
+4.0,Agree,48,148,1,32.432432432432435,32.214765100671144,E10,I can accept constructive feedback from clinical supervisors without doubting my ability.
+5.0,Strongly agree,24,148,1,16.216216216216218,16.107382550335572,E10,I can accept constructive feedback from clinical supervisors without doubting my ability.
+1.0,Strongly disagree,40,146,3,27.397260273972602,26.845637583892618,F1,My family expects me to achieve top results.
+2.0,Disagree,21,146,3,14.383561643835616,14.093959731543624,F1,My family expects me to achieve top results.
+3.0,Neutral,24,146,3,16.438356164383563,16.107382550335572,F1,My family expects me to achieve top results.
+4.0,Agree,39,146,3,26.71232876712329,26.174496644295303,F1,My family expects me to achieve top results.
+5.0,Strongly agree,22,146,3,15.068493150684931,14.765100671140939,F1,My family expects me to achieve top results.
+1.0,Strongly disagree,15,147,2,10.204081632653061,10.06711409395973,F2,"In my family I am (or was) seen as ""the smart one"" who must not fail."
+2.0,Disagree,28,147,2,19.047619047619047,18.79194630872483,F2,"In my family I am (or was) seen as ""the smart one"" who must not fail."
+3.0,Neutral,53,147,2,36.054421768707485,35.57046979865772,F2,"In my family I am (or was) seen as ""the smart one"" who must not fail."
+4.0,Agree,27,147,2,18.367346938775512,18.120805369127517,F2,"In my family I am (or was) seen as ""the smart one"" who must not fail."
+5.0,Strongly agree,24,147,2,16.3265306122449,16.107382550335572,F2,"In my family I am (or was) seen as ""the smart one"" who must not fail."
+1.0,Strongly disagree,21,147,2,14.285714285714286,14.093959731543624,F3,I feel my family's pride depends on my academic success.
+2.0,Disagree,33,147,2,22.448979591836736,22.14765100671141,F3,I feel my family's pride depends on my academic success.
+3.0,Neutral,44,147,2,29.931972789115648,29.530201342281877,F3,I feel my family's pride depends on my academic success.
+4.0,Agree,32,147,2,21.768707482993197,21.476510067114095,F3,I feel my family's pride depends on my academic success.
+5.0,Strongly agree,17,147,2,11.564625850340136,11.409395973154362,F3,I feel my family's pride depends on my academic success.
+1.0,Strongly disagree,15,147,2,10.204081632653061,10.06711409395973,F4,People around me tend to value a person's worth by their grades or performance.
+2.0,Disagree,33,147,2,22.448979591836736,22.14765100671141,F4,People around me tend to value a person's worth by their grades or performance.
+3.0,Neutral,39,147,2,26.53061224489796,26.174496644295303,F4,People around me tend to value a person's worth by their grades or performance.
+4.0,Agree,32,147,2,21.768707482993197,21.476510067114095,F4,People around me tend to value a person's worth by their grades or performance.
+5.0,Strongly agree,28,147,2,19.047619047619047,18.79194630872483,F4,People around me tend to value a person's worth by their grades or performance.
+1.0,Strongly disagree,41,147,2,27.891156462585034,27.516778523489933,F5,"I am often compared with siblings, cousins or classmates."
+2.0,Disagree,23,147,2,15.646258503401361,15.436241610738255,F5,"I am often compared with siblings, cousins or classmates."
+3.0,Neutral,39,147,2,26.53061224489796,26.174496644295303,F5,"I am often compared with siblings, cousins or classmates."
+4.0,Agree,25,147,2,17.006802721088434,16.778523489932887,F5,"I am often compared with siblings, cousins or classmates."
+5.0,Strongly agree,19,147,2,12.92517006802721,12.751677852348994,F5,"I am often compared with siblings, cousins or classmates."
+1.0,Strongly disagree,33,147,2,22.448979591836736,22.14765100671141,F6,I do not receive enough emotional support when I struggle with my studies.
+2.0,Disagree,31,147,2,21.08843537414966,20.80536912751678,F6,I do not receive enough emotional support when I struggle with my studies.
+3.0,Neutral,44,147,2,29.931972789115648,29.530201342281877,F6,I do not receive enough emotional support when I struggle with my studies.
+4.0,Agree,21,147,2,14.285714285714286,14.093959731543624,F6,I do not receive enough emotional support when I struggle with my studies.
+5.0,Strongly agree,18,147,2,12.244897959183673,12.080536912751677,F6,I do not receive enough emotional support when I struggle with my studies.
+1.0,Strongly disagree,44,148,1,29.72972972972973,29.530201342281877,F7,My family does not recognise my achievements as evidence of my real ability.
+2.0,Disagree,24,148,1,16.216216216216218,16.107382550335572,F7,My family does not recognise my achievements as evidence of my real ability.
+3.0,Neutral,36,148,1,24.324324324324323,24.161073825503355,F7,My family does not recognise my achievements as evidence of my real ability.
+4.0,Agree,29,148,1,19.594594594594593,19.463087248322147,F7,My family does not recognise my achievements as evidence of my real ability.
+5.0,Strongly agree,15,148,1,10.135135135135135,10.06711409395973,F7,My family does not recognise my achievements as evidence of my real ability.
+1.0,Strongly disagree,30,148,1,20.27027027027027,20.13422818791946,F8,The competitive environment at my university makes me doubt myself.
+2.0,Disagree,22,148,1,14.864864864864865,14.765100671140939,F8,The competitive environment at my university makes me doubt myself.
+3.0,Neutral,57,148,1,38.513513513513516,38.25503355704698,F8,The competitive environment at my university makes me doubt myself.
+4.0,Agree,25,148,1,16.89189189189189,16.778523489932887,F8,The competitive environment at my university makes me doubt myself.
+5.0,Strongly agree,14,148,1,9.45945945945946,9.395973154362416,F8,The competitive environment at my university makes me doubt myself.
+1.0,Strongly disagree,57,147,2,38.775510204081634,38.25503355704698,F9,I feel pressure to represent my family or community through my profession.
+2.0,Disagree,27,147,2,18.367346938775512,18.120805369127517,F9,I feel pressure to represent my family or community through my profession.
+3.0,Neutral,32,147,2,21.768707482993197,21.476510067114095,F9,I feel pressure to represent my family or community through my profession.
+4.0,Agree,21,147,2,14.285714285714286,14.093959731543624,F9,I feel pressure to represent my family or community through my profession.
+5.0,Strongly agree,10,147,2,6.802721088435374,6.7114093959731544,F9,I feel pressure to represent my family or community through my profession.
+1.0,Strongly disagree,32,147,2,21.768707482993197,21.476510067114095,F10,Social media or peer talk about others' success makes me feel less capable.
+2.0,Disagree,35,147,2,23.80952380952381,23.48993288590604,F10,Social media or peer talk about others' success makes me feel less capable.
+3.0,Neutral,38,147,2,25.85034013605442,25.503355704697988,F10,Social media or peer talk about others' success makes me feel less capable.
+4.0,Agree,29,147,2,19.727891156462587,19.463087248322147,F10,Social media or peer talk about others' success makes me feel less capable.
+5.0,Strongly agree,13,147,2,8.843537414965986,8.724832214765101,F10,Social media or peer talk about others' success makes me feel less capable.
+1.0,Never,44,148,1,29.72972972972973,29.530201342281877,G1,Feeling anxious or tense about my studies
+2.0,Rarely,21,148,1,14.18918918918919,14.093959731543624,G1,Feeling anxious or tense about my studies
+3.0,Sometimes,33,148,1,22.2972972972973,22.14765100671141,G1,Feeling anxious or tense about my studies
+4.0,Often,19,148,1,12.837837837837839,12.751677852348994,G1,Feeling anxious or tense about my studies
+5.0,Almost always,31,148,1,20.945945945945947,20.80536912751678,G1,Feeling anxious or tense about my studies
+1.0,Never,22,146,3,15.068493150684931,14.765100671140939,G2,"Feeling low, sad or hopeless"
+2.0,Rarely,39,146,3,26.71232876712329,26.174496644295303,G2,"Feeling low, sad or hopeless"
+3.0,Sometimes,47,146,3,32.19178082191781,31.543624161073826,G2,"Feeling low, sad or hopeless"
+4.0,Often,21,146,3,14.383561643835616,14.093959731543624,G2,"Feeling low, sad or hopeless"
+5.0,Almost always,17,146,3,11.643835616438356,11.409395973154362,G2,"Feeling low, sad or hopeless"
+1.0,Never,31,148,1,20.945945945945947,20.80536912751678,G3,Feeling emotionally exhausted by my studies (burnout)
+2.0,Rarely,24,148,1,16.216216216216218,16.107382550335572,G3,Feeling emotionally exhausted by my studies (burnout)
+3.0,Sometimes,46,148,1,31.08108108108108,30.87248322147651,G3,Feeling emotionally exhausted by my studies (burnout)
+4.0,Often,22,148,1,14.864864864864865,14.765100671140939,G3,Feeling emotionally exhausted by my studies (burnout)
+5.0,Almost always,25,148,1,16.89189189189189,16.778523489932887,G3,Feeling emotionally exhausted by my studies (burnout)
+1.0,Never,23,145,4,15.862068965517242,15.436241610738255,G4,Reduced motivation or productivity
+2.0,Rarely,37,145,4,25.517241379310345,24.83221476510067,G4,Reduced motivation or productivity
+3.0,Sometimes,45,145,4,31.03448275862069,30.201342281879196,G4,Reduced motivation or productivity
+4.0,Often,25,145,4,17.24137931034483,16.778523489932887,G4,Reduced motivation or productivity
+5.0,Almost always,15,145,4,10.344827586206897,10.06711409395973,G4,Reduced motivation or productivity
+1.0,Never,34,148,1,22.972972972972972,22.818791946308725,G5,Difficulty sleeping because of worry about my performance
+2.0,Rarely,21,148,1,14.18918918918919,14.093959731543624,G5,Difficulty sleeping because of worry about my performance
+3.0,Sometimes,45,148,1,30.405405405405407,30.201342281879196,G5,Difficulty sleeping because of worry about my performance
+4.0,Often,17,148,1,11.486486486486486,11.409395973154362,G5,Difficulty sleeping because of worry about my performance
+5.0,Almost always,31,148,1,20.945945945945947,20.80536912751678,G5,Difficulty sleeping because of worry about my performance
+1.0,Never,41,147,2,27.891156462585034,27.516778523489933,G6,Loss of self-confidence
+2.0,Rarely,30,147,2,20.408163265306122,20.13422818791946,G6,Loss of self-confidence
+3.0,Sometimes,38,147,2,25.85034013605442,25.503355704697988,G6,Loss of self-confidence
+4.0,Often,19,147,2,12.92517006802721,12.751677852348994,G6,Loss of self-confidence
+5.0,Almost always,19,147,2,12.92517006802721,12.751677852348994,G6,Loss of self-confidence
+1.0,Never,36,148,1,24.324324324324323,24.161073825503355,G7,Dissatisfaction with my choice of programme or career
+2.0,Rarely,29,148,1,19.594594594594593,19.463087248322147,G7,Dissatisfaction with my choice of programme or career
+3.0,Sometimes,47,148,1,31.756756756756758,31.543624161073826,G7,Dissatisfaction with my choice of programme or career
+4.0,Often,17,148,1,11.486486486486486,11.409395973154362,G7,Dissatisfaction with my choice of programme or career
+5.0,Almost always,19,148,1,12.837837837837839,12.751677852348994,G7,Dissatisfaction with my choice of programme or career
+1.0,Never,46,148,1,31.08108108108108,30.87248322147651,G8,Withdrawing from classmates or avoiding social or academic activities
+2.0,Rarely,16,148,1,10.81081081081081,10.738255033557047,G8,Withdrawing from classmates or avoiding social or academic activities
+3.0,Sometimes,45,148,1,30.405405405405407,30.201342281879196,G8,Withdrawing from classmates or avoiding social or academic activities
+4.0,Often,25,148,1,16.89189189189189,16.778523489932887,G8,Withdrawing from classmates or avoiding social or academic activities
+5.0,Almost always,16,148,1,10.81081081081081,10.738255033557047,G8,Withdrawing from classmates or avoiding social or academic activities
+0.0,"No, I have not talked to anyone",50,129,20,38.75968992248062,33.557046979865774,G9,Have you ever talked to anyone about feelings of self-doubt or feeling like a fraud?
+1.0,"Yes, a friend or classmate",33,129,20,25.58139534883721,22.14765100671141,G9,Have you ever talked to anyone about feelings of self-doubt or feeling like a fraud?
+2.0,"Yes, a family member",35,129,20,27.131782945736433,23.48993288590604,G9,Have you ever talked to anyone about feelings of self-doubt or feeling like a fraud?
+3.0,"Yes, a teacher or mentor",6,129,20,4.651162790697675,4.026845637583893,G9,Have you ever talked to anyone about feelings of self-doubt or feeling like a fraud?
+4.0,"Yes, a counsellor or mental health professional",5,129,20,3.875968992248062,3.3557046979865772,G9,Have you ever talked to anyone about feelings of self-doubt or feeling like a fraud?
+0.0,No,41,139,10,29.496402877697843,27.516778523489933,G10,"Does Isra University, Hyderabad Campus offer counselling or student support services?"
+1.0,Yes,44,139,10,31.654676258992804,29.530201342281877,G10,"Does Isra University, Hyderabad Campus offer counselling or student support services?"
+2.0,I don't know,54,139,10,38.84892086330935,36.241610738255034,G10,"Does Isra University, Hyderabad Campus offer counselling or student support services?"
+0.0,No,75,129,20,58.13953488372093,50.33557046979866,G11,Have you used these services?
+1.0,Yes,31,129,20,24.031007751937985,20.80536912751678,G11,Have you used these services?
+2.0,Not available,23,129,20,17.829457364341085,15.436241610738255,G11,Have you used these services?
+1.0,Strongly disagree,47,149,0,31.543624161073826,31.543624161073826,G13,A peer-support group would help me feel less alone with these feelings.
+2.0,Disagree,34,149,0,22.818791946308725,22.818791946308725,G13,A peer-support group would help me feel less alone with these feelings.
+3.0,Neutral,45,149,0,30.201342281879196,30.201342281879196,G13,A peer-support group would help me feel less alone with these feelings.
+4.0,Agree,11,149,0,7.382550335570469,7.382550335570469,G13,A peer-support group would help me feel less alone with these feelings.
+5.0,Strongly agree,12,149,0,8.053691275167786,8.053691275167786,G13,A peer-support group would help me feel less alone with these feelings.
+1.0,Strongly disagree,21,148,1,14.18918918918919,14.093959731543624,G14,A mentorship programme with senior students or faculty would help my confidence.
+2.0,Disagree,38,148,1,25.675675675675677,25.503355704697988,G14,A mentorship programme with senior students or faculty would help my confidence.
+3.0,Neutral,51,148,1,34.45945945945946,34.22818791946309,G14,A mentorship programme with senior students or faculty would help my confidence.
+4.0,Agree,31,148,1,20.945945945945947,20.80536912751678,G14,A mentorship programme with senior students or faculty would help my confidence.
+5.0,Strongly agree,7,148,1,4.72972972972973,4.697986577181208,G14,A mentorship programme with senior students or faculty would help my confidence.
+1.0,Strongly disagree,24,148,1,16.216216216216218,16.107382550335572,G15,Workshops on self-reflection and recognising achievements would be useful for me.
+2.0,Disagree,22,148,1,14.864864864864865,14.765100671140939,G15,Workshops on self-reflection and recognising achievements would be useful for me.
+3.0,Neutral,54,148,1,36.486486486486484,36.241610738255034,G15,Workshops on self-reflection and recognising achievements would be useful for me.
+4.0,Agree,32,148,1,21.62162162162162,21.476510067114095,G15,Workshops on self-reflection and recognising achievements would be useful for me.
+5.0,Strongly agree,16,148,1,10.81081081081081,10.738255033557047,G15,Workshops on self-reflection and recognising achievements would be useful for me.
+1.0,Strongly disagree,26,148,1,17.56756756756757,17.449664429530202,G16,I would be willing to use counselling services if they were available and confidential.
+2.0,Disagree,19,148,1,12.837837837837839,12.751677852348994,G16,I would be willing to use counselling services if they were available and confidential.
+3.0,Neutral,50,148,1,33.78378378378378,33.557046979865774,G16,I would be willing to use counselling services if they were available and confidential.
+4.0,Agree,37,148,1,25.0,24.83221476510067,G16,I would be willing to use counselling services if they were available and confidential.
+5.0,Strongly agree,16,148,1,10.81081081081081,10.738255033557047,G16,I would be willing to use counselling services if they were available and confidential.
+0.0,No,67,132,17,50.75757575757576,44.966442953020135,G12_1,Remind myself of my past achievements
+1.0,Yes,65,132,17,49.24242424242424,43.624161073825505,G12_1,Remind myself of my past achievements
+0.0,No,90,132,17,68.18181818181819,60.40268456375839,G12_2,Talk to peers who share similar experiences
+1.0,Yes,42,132,17,31.818181818181817,28.187919463087248,G12_2,Talk to peers who share similar experiences
+0.0,No,87,132,17,65.9090909090909,58.38926174496644,G12_3,Seek advice from a mentor or teacher
+1.0,Yes,45,132,17,34.09090909090909,30.201342281879196,G12_3,Seek advice from a mentor or teacher
+0.0,No,64,132,17,48.484848484848484,42.95302013422819,G12_4,Work even harder or longer
+1.0,Yes,68,132,17,51.515151515151516,45.63758389261745,G12_4,Work even harder or longer
+0.0,No,100,132,17,75.75757575757575,67.11409395973155,G12_5,Avoid the situation or task
+1.0,Yes,32,132,17,24.242424242424242,21.476510067114095,G12_5,Avoid the situation or task
+0.0,No,81,132,17,61.36363636363637,54.36241610738255,G12_6,Exercise or physical activity
+1.0,Yes,51,132,17,38.63636363636363,34.22818791946309,G12_6,Exercise or physical activity
+0.0,No,61,132,17,46.21212121212121,40.939597315436245,G12_7,"Prayer, meditation or relaxation"
+1.0,Yes,71,132,17,53.78787878787879,47.651006711409394,G12_7,"Prayer, meditation or relaxation"
+0.0,No,98,132,17,74.24242424242425,65.77181208053692,G12_8,Reflective writing or journaling
+1.0,Yes,34,132,17,25.757575757575758,22.818791946308725,G12_8,Reflective writing or journaling
+0.0,No,108,132,17,81.81818181818181,72.48322147651007,G12_9,Nothing in particular
+1.0,Yes,24,132,17,18.181818181818183,16.107382550335572,G12_9,Nothing in particular
+0.0,No,131,132,17,99.24242424242425,87.91946308724832,G12_10,Other
+1.0,Yes,1,132,17,0.7575757575757576,0.6711409395973155,G12_10,Other
+0.0,No,115,132,17,87.12121212121212,77.18120805369128,G12_conflict,Contradictory coping selection
+1.0,Yes,17,132,17,12.878787878787879,11.409395973154362,G12_conflict,Contradictory coping selection
+0.0,Negative,102,140,9,72.85714285714286,68.45637583892618,IS_status,IS_status
+1.0,Positive,38,140,9,27.142857142857142,25.503355704697988,IS_status,IS_status
+1.0,Low,45,131,18,34.35114503816794,30.201342281879196,C_band,C_band
+2.0,Moderate,61,131,18,46.56488549618321,40.939597315436245,C_band,C_band
+3.0,Frequent,22,131,18,16.793893129770993,14.765100671140939,C_band,C_band
+4.0,Intense,3,131,18,2.2900763358778624,2.0134228187919465,C_band,C_band
+0.0,Negative,107,146,3,73.28767123287672,71.81208053691275,B_bound,B_bound
+1.0,Positive,39,146,3,26.71232876712329,26.174496644295303,B_bound,B_bound

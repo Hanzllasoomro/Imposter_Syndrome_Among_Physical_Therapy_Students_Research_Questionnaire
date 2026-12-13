@@ -1,0 +1,3 @@
+Comparison,N,Pearson chi2,df,p,Fisher p,Cramer V,Expected <5 %,Min expected,Note
+Male vs female,133,0.1927370948379353,1,0.6606482540518259,1.0,0.038067717149929445,25.0,3.6842105263157894,Fisher exact available
+First vs final year,72,0.004944769669881711,1,0.9439397153677636,1.0,0.008287180251818762,0.0,10.86111111111111,Fisher exact available
